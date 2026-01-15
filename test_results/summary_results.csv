@@ -1,0 +1,6 @@
+scenario_name,map_file,timestamp,success,failure_reason,planning_time_ms,convergence_time_ms,convergence_step,total_steps_logged,map_rows,map_cols,num_obstacles,robot_width,robot_height,nodes_explored,path_length,path_cost
+Simple Map,map/scenario1_simple.txt,2026-01-04T22:59:26.677459,True,,0.0,,8,10,3,9,0,1,1,9,9,8.0
+Corridor Map,map/scenario2_corridor.txt,2026-01-04T22:59:26.759756,True,,0.0,,13,15,3,14,13,1,1,14,14,13.0
+Maze Map,map/scenario3_maze.txt,2026-01-04T22:59:26.880377,True,,0.0,,13,28,8,10,28,1,1,27,14,14.242640687119286
+Cluttered Map,map/scenario4_cluttered.txt,2026-01-04T22:59:26.976339,True,,1.9991397857666016,0.99945068359375,11,21,7,12,23,1,1,20,12,13.485281374238573
+Example Map,map/example_map.txt,2026-01-04T22:59:27.076450,True,,0.0,,8,13,5,9,15,2,2,12,9,9.65685424949238

@@ -1,0 +1,977 @@
+[
+  {
+    "scenario_name": "Simple Map",
+    "map_file": "map/scenario1_simple.txt",
+    "timestamp": "2026-01-04T22:59:26.677459",
+    "success": true,
+    "failure_reason": null,
+    "planning_time_ms": 0.0,
+    "convergence_time_ms": null,
+    "convergence_step": 8,
+    "total_steps_logged": 10,
+    "map_rows": 3,
+    "map_cols": 9,
+    "num_obstacles": 0,
+    "robot_width": 1,
+    "robot_height": 1,
+    "nodes_explored": 9,
+    "path_length": 9,
+    "path_cost": 8.0,
+    "step_log": [
+      {
+        "step": 0,
+        "position": [
+          0,
+          0
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 8.0,
+        "method": "astar"
+      },
+      {
+        "step": 0,
+        "position": [
+          0,
+          0
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 8.0,
+        "method": "astar"
+      },
+      {
+        "step": 1,
+        "position": [
+          0,
+          1
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 7.0,
+        "method": "astar"
+      },
+      {
+        "step": 2,
+        "position": [
+          0,
+          2
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 6.0,
+        "method": "astar"
+      },
+      {
+        "step": 3,
+        "position": [
+          0,
+          3
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 5.0,
+        "method": "astar"
+      },
+      {
+        "step": 4,
+        "position": [
+          0,
+          4
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 4.0,
+        "method": "astar"
+      },
+      {
+        "step": 5,
+        "position": [
+          0,
+          5
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 3.0,
+        "method": "astar"
+      },
+      {
+        "step": 6,
+        "position": [
+          0,
+          6
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 2.0,
+        "method": "astar"
+      },
+      {
+        "step": 7,
+        "position": [
+          0,
+          7
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 1.0,
+        "method": "astar"
+      },
+      {
+        "step": 8,
+        "position": [
+          0,
+          8
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 0.0,
+        "method": "astar"
+      }
+    ]
+  },
+  {
+    "scenario_name": "Corridor Map",
+    "map_file": "map/scenario2_corridor.txt",
+    "timestamp": "2026-01-04T22:59:26.759756",
+    "success": true,
+    "failure_reason": null,
+    "planning_time_ms": 0.0,
+    "convergence_time_ms": null,
+    "convergence_step": 13,
+    "total_steps_logged": 15,
+    "map_rows": 3,
+    "map_cols": 14,
+    "num_obstacles": 13,
+    "robot_width": 1,
+    "robot_height": 1,
+    "nodes_explored": 14,
+    "path_length": 14,
+    "path_cost": 13.0,
+    "step_log": [
+      {
+        "step": 0,
+        "position": [
+          0,
+          0
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 13.0,
+        "method": "astar"
+      },
+      {
+        "step": 0,
+        "position": [
+          0,
+          0
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 13.0,
+        "method": "astar"
+      },
+      {
+        "step": 1,
+        "position": [
+          0,
+          1
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 12.0,
+        "method": "astar"
+      },
+      {
+        "step": 2,
+        "position": [
+          0,
+          2
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 11.0,
+        "method": "astar"
+      },
+      {
+        "step": 3,
+        "position": [
+          0,
+          3
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 10.0,
+        "method": "astar"
+      },
+      {
+        "step": 4,
+        "position": [
+          0,
+          4
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 9.0,
+        "method": "astar"
+      },
+      {
+        "step": 5,
+        "position": [
+          0,
+          5
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 8.0,
+        "method": "astar"
+      },
+      {
+        "step": 6,
+        "position": [
+          0,
+          6
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 7.0,
+        "method": "astar"
+      },
+      {
+        "step": 7,
+        "position": [
+          0,
+          7
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 6.0,
+        "method": "astar"
+      },
+      {
+        "step": 8,
+        "position": [
+          0,
+          8
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 5.0,
+        "method": "astar"
+      },
+      {
+        "step": 9,
+        "position": [
+          0,
+          9
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 4.0,
+        "method": "astar"
+      },
+      {
+        "step": 10,
+        "position": [
+          0,
+          10
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 3.0,
+        "method": "astar"
+      },
+      {
+        "step": 11,
+        "position": [
+          0,
+          11
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 2.0,
+        "method": "astar"
+      },
+      {
+        "step": 12,
+        "position": [
+          0,
+          12
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 1.0,
+        "method": "astar"
+      },
+      {
+        "step": 13,
+        "position": [
+          0,
+          13
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 0.0,
+        "method": "astar"
+      }
+    ]
+  },
+  {
+    "scenario_name": "Maze Map",
+    "map_file": "map/scenario3_maze.txt",
+    "timestamp": "2026-01-04T22:59:26.880377",
+    "success": true,
+    "failure_reason": null,
+    "planning_time_ms": 0.0,
+    "convergence_time_ms": null,
+    "convergence_step": 13,
+    "total_steps_logged": 28,
+    "map_rows": 8,
+    "map_cols": 10,
+    "num_obstacles": 28,
+    "robot_width": 1,
+    "robot_height": 1,
+    "nodes_explored": 27,
+    "path_length": 14,
+    "path_cost": 14.242640687119286,
+    "step_log": [
+      {
+        "step": 0,
+        "position": [
+          0,
+          0
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 11.40175425099138,
+        "method": "astar"
+      },
+      {
+        "step": 0,
+        "position": [
+          0,
+          0
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 11.40175425099138,
+        "method": "astar"
+      },
+      {
+        "step": 1,
+        "position": [
+          1,
+          0
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 10.816653826391969,
+        "method": "astar"
+      },
+      {
+        "step": 2,
+        "position": [
+          2,
+          0
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 10.295630140987,
+        "method": "astar"
+      },
+      {
+        "step": 3,
+        "position": [
+          3,
+          0
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 9.848857801796104,
+        "method": "astar"
+      },
+      {
+        "step": 1,
+        "position": [
+          1,
+          1
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 10.0,
+        "method": "astar"
+      },
+      {
+        "step": 1,
+        "position": [
+          0,
+          1
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 10.63014581273465,
+        "method": "astar"
+      },
+      {
+        "step": 2,
+        "position": [
+          2,
+          1
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 9.433981132056603,
+        "method": "astar"
+      },
+      {
+        "step": 3,
+        "position": [
+          3,
+          2
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 8.06225774829855,
+        "method": "astar"
+      },
+      {
+        "step": 4,
+        "position": [
+          3,
+          3
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 7.211102550927978,
+        "method": "astar"
+      },
+      {
+        "step": 3,
+        "position": [
+          3,
+          1
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 8.94427190999916,
+        "method": "astar"
+      },
+      {
+        "step": 4,
+        "position": [
+          2,
+          3
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 7.810249675906654,
+        "method": "astar"
+      },
+      {
+        "step": 4,
+        "position": [
+          4,
+          0
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 9.486832980505138,
+        "method": "astar"
+      },
+      {
+        "step": 5,
+        "position": [
+          5,
+          1
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 8.246211251235321,
+        "method": "astar"
+      },
+      {
+        "step": 6,
+        "position": [
+          5,
+          2
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 7.280109889280518,
+        "method": "astar"
+      },
+      {
+        "step": 7,
+        "position": [
+          5,
+          3
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 6.324555320336759,
+        "method": "astar"
+      },
+      {
+        "step": 8,
+        "position": [
+          5,
+          4
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 5.385164807134504,
+        "method": "astar"
+      },
+      {
+        "step": 9,
+        "position": [
+          5,
+          5
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 4.47213595499958,
+        "method": "astar"
+      },
+      {
+        "step": 7,
+        "position": [
+          6,
+          3
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 6.082762530298219,
+        "method": "astar"
+      },
+      {
+        "step": 8,
+        "position": [
+          7,
+          3
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 6.0,
+        "method": "astar"
+      },
+      {
+        "step": 10,
+        "position": [
+          5,
+          6
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 3.605551275463989,
+        "method": "astar"
+      },
+      {
+        "step": 5,
+        "position": [
+          5,
+          0
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 9.219544457292887,
+        "method": "astar"
+      },
+      {
+        "step": 8,
+        "position": [
+          7,
+          4
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 5.0,
+        "method": "astar"
+      },
+      {
+        "step": 9,
+        "position": [
+          7,
+          5
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 4.0,
+        "method": "astar"
+      },
+      {
+        "step": 10,
+        "position": [
+          7,
+          6
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 3.0,
+        "method": "astar"
+      },
+      {
+        "step": 11,
+        "position": [
+          7,
+          7
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 2.0,
+        "method": "astar"
+      },
+      {
+        "step": 12,
+        "position": [
+          7,
+          8
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 1.0,
+        "method": "astar"
+      },
+      {
+        "step": 13,
+        "position": [
+          7,
+          9
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 0.0,
+        "method": "astar"
+      }
+    ]
+  },
+  {
+    "scenario_name": "Cluttered Map",
+    "map_file": "map/scenario4_cluttered.txt",
+    "timestamp": "2026-01-04T22:59:26.976339",
+    "success": true,
+    "failure_reason": null,
+    "planning_time_ms": 1.9991397857666016,
+    "convergence_time_ms": 0.99945068359375,
+    "convergence_step": 11,
+    "total_steps_logged": 21,
+    "map_rows": 7,
+    "map_cols": 12,
+    "num_obstacles": 23,
+    "robot_width": 1,
+    "robot_height": 1,
+    "nodes_explored": 20,
+    "path_length": 12,
+    "path_cost": 13.485281374238573,
+    "step_log": [
+      {
+        "step": 0,
+        "position": [
+          0,
+          0
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 12.529964086141668,
+        "method": "astar"
+      },
+      {
+        "step": 0,
+        "position": [
+          0,
+          0
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 12.529964086141668,
+        "method": "astar"
+      },
+      {
+        "step": 1,
+        "position": [
+          0,
+          1
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 11.661903789690601,
+        "method": "astar"
+      },
+      {
+        "step": 2,
+        "position": [
+          1,
+          2
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 10.295630140987,
+        "method": "astar"
+      },
+      {
+        "step": 3,
+        "position": [
+          2,
+          2
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 9.848857801796104,
+        "method": "astar"
+      },
+      {
+        "step": 3,
+        "position": [
+          2,
+          3
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 8.94427190999916,
+        "method": "astar"
+      },
+      {
+        "step": 2,
+        "position": [
+          0,
+          2
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 10.816653826391969,
+        "method": "astar"
+      },
+      {
+        "step": 4,
+        "position": [
+          2,
+          4
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 8.06225774829855,
+        "method": "astar"
+      },
+      {
+        "step": 5,
+        "position": [
+          2,
+          5
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 7.211102550927978,
+        "method": "astar"
+      },
+      {
+        "step": 5,
+        "position": [
+          3,
+          5
+        ],
+        "time_elapsed_ms": 0.99945068359375,
+        "distance_to_goal": 6.708203932499369,
+        "method": "astar"
+      },
+      {
+        "step": 6,
+        "position": [
+          4,
+          6
+        ],
+        "time_elapsed_ms": 0.99945068359375,
+        "distance_to_goal": 5.385164807134504,
+        "method": "astar"
+      },
+      {
+        "step": 1,
+        "position": [
+          1,
+          0
+        ],
+        "time_elapsed_ms": 0.99945068359375,
+        "distance_to_goal": 12.083045973594572,
+        "method": "astar"
+      },
+      {
+        "step": 7,
+        "position": [
+          4,
+          7
+        ],
+        "time_elapsed_ms": 0.99945068359375,
+        "distance_to_goal": 4.47213595499958,
+        "method": "astar"
+      },
+      {
+        "step": 2,
+        "position": [
+          2,
+          1
+        ],
+        "time_elapsed_ms": 0.99945068359375,
+        "distance_to_goal": 10.770329614269007,
+        "method": "astar"
+      },
+      {
+        "step": 6,
+        "position": [
+          2,
+          6
+        ],
+        "time_elapsed_ms": 0.99945068359375,
+        "distance_to_goal": 6.4031242374328485,
+        "method": "astar"
+      },
+      {
+        "step": 7,
+        "position": [
+          3,
+          7
+        ],
+        "time_elapsed_ms": 0.99945068359375,
+        "distance_to_goal": 5.0,
+        "method": "astar"
+      },
+      {
+        "step": 3,
+        "position": [
+          3,
+          2
+        ],
+        "time_elapsed_ms": 0.99945068359375,
+        "distance_to_goal": 9.486832980505138,
+        "method": "astar"
+      },
+      {
+        "step": 8,
+        "position": [
+          3,
+          8
+        ],
+        "time_elapsed_ms": 0.99945068359375,
+        "distance_to_goal": 4.242640687119285,
+        "method": "astar"
+      },
+      {
+        "step": 9,
+        "position": [
+          4,
+          9
+        ],
+        "time_elapsed_ms": 0.99945068359375,
+        "distance_to_goal": 2.8284271247461903,
+        "method": "astar"
+      },
+      {
+        "step": 10,
+        "position": [
+          5,
+          10
+        ],
+        "time_elapsed_ms": 0.99945068359375,
+        "distance_to_goal": 1.4142135623730951,
+        "method": "astar"
+      },
+      {
+        "step": 11,
+        "position": [
+          6,
+          11
+        ],
+        "time_elapsed_ms": 0.99945068359375,
+        "distance_to_goal": 0.0,
+        "method": "astar"
+      }
+    ]
+  },
+  {
+    "scenario_name": "Example Map",
+    "map_file": "map/example_map.txt",
+    "timestamp": "2026-01-04T22:59:27.076450",
+    "success": true,
+    "failure_reason": null,
+    "planning_time_ms": 0.0,
+    "convergence_time_ms": null,
+    "convergence_step": 8,
+    "total_steps_logged": 13,
+    "map_rows": 5,
+    "map_cols": 9,
+    "num_obstacles": 15,
+    "robot_width": 2,
+    "robot_height": 2,
+    "nodes_explored": 12,
+    "path_length": 9,
+    "path_cost": 9.65685424949238,
+    "step_log": [
+      {
+        "step": 0,
+        "position": [
+          4,
+          0
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 8.0,
+        "method": "astar"
+      },
+      {
+        "step": 0,
+        "position": [
+          4,
+          0
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 8.0,
+        "method": "astar"
+      },
+      {
+        "step": 1,
+        "position": [
+          4,
+          1
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 7.0,
+        "method": "astar"
+      },
+      {
+        "step": 2,
+        "position": [
+          4,
+          2
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 6.0,
+        "method": "astar"
+      },
+      {
+        "step": 3,
+        "position": [
+          4,
+          3
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 5.0,
+        "method": "astar"
+      },
+      {
+        "step": 4,
+        "position": [
+          4,
+          4
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 4.0,
+        "method": "astar"
+      },
+      {
+        "step": 2,
+        "position": [
+          3,
+          2
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 6.082762530298219,
+        "method": "astar"
+      },
+      {
+        "step": 3,
+        "position": [
+          2,
+          3
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 5.385164807134504,
+        "method": "astar"
+      },
+      {
+        "step": 4,
+        "position": [
+          2,
+          4
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 4.47213595499958,
+        "method": "astar"
+      },
+      {
+        "step": 5,
+        "position": [
+          2,
+          5
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 3.605551275463989,
+        "method": "astar"
+      },
+      {
+        "step": 6,
+        "position": [
+          3,
+          6
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 2.23606797749979,
+        "method": "astar"
+      },
+      {
+        "step": 7,
+        "position": [
+          4,
+          7
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 1.0,
+        "method": "astar"
+      },
+      {
+        "step": 8,
+        "position": [
+          4,
+          8
+        ],
+        "time_elapsed_ms": 0.0,
+        "distance_to_goal": 0.0,
+        "method": "astar"
+      }
+    ]
+  }
+]

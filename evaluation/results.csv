@@ -1,0 +1,9 @@
+scenario_name,map_file,success,failure_reason,planning_time_ms,convergence_time_ms,convergence_step,total_steps_logged,map_rows,map_cols,num_obstacles,robot_width,robot_height,nodes_explored,path_length,path_cost
+Scenario 1: Simple,map/scenario1_simple.txt,True,,0.0,,8,10,3,9,0,1,1,9,9,8.0
+Scenario 2: Corridor,map/scenario2_corridor.txt,True,,1.001119613647461,,13,15,3,14,13,1,1,14,14,13.0
+Scenario 3: Maze,map/scenario3_maze.txt,True,,0.9996891021728516,0.9996891021728516,13,28,8,10,28,1,1,27,14,14.242640687119286
+Scenario 4: Cluttered,map/scenario4_cluttered.txt,True,,0.9973049163818359,0.9973049163818359,11,21,7,12,23,1,1,20,12,13.485281374238573
+Scenario 5: Narrow,map/scenario5_narrow.txt,True,,0.9970664978027344,,9,14,5,10,18,1,1,13,10,10.65685424949238
+Scenario 6: Large,map/scenario6_large.txt,True,,2.9947757720947266,,18,80,11,15,51,1,1,79,19,20.48528137423857
+Scenario 3: Maze (2x2 Robot),map/scenario3_maze.txt,False,Path did not reach goal,1.0001659393310547,,,23,8,10,28,2,2,10,0,0.0
+Scenario 4: Cluttered (2x2 Robot),map/scenario4_cluttered.txt,False,Path did not reach goal,0.9968280792236328,,,18,7,12,23,2,2,5,0,0.0

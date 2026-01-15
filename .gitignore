@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Generated output files
+*.png
+*.csv
+*.json
+!evaluation/results.json
+!evaluation/results.csv
+!test_results/detailed_results.json
+!test_results/summary_results.csv
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific (keep map files but ignore generated outputs)
+# Keep all map files and config files
